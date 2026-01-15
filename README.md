@@ -26,16 +26,6 @@ This platform provides a high-performance, mobile-optimized interface for custom
 *   Icons: Lucide React
 *   Deployment: Vercel / GitHub Pages
 
-## Live Demo
-
-https://rahulshyamcivil.github.io/osb-hot-chat/
-
-## Screenshots
-
-[Add screenshot of desktop home page]
-[Add screenshot of mobile menu view]
-[Add screenshot of nutrition module]
-
 ## Installation & Setup
 
 Follow these steps to set up the project locally for development:
